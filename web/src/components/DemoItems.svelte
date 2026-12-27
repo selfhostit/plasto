@@ -74,8 +74,10 @@
           <button
             class="text-sm text-zinc-400 hover:text-red-600"
             aria-label="Delete {item.title}"
-            onclick={() => remove(item)}>✕</button
+            onclick={() => remove(item)}
           >
+            ✕
+          </button>
         </li>
       {/each}
     </ul>
